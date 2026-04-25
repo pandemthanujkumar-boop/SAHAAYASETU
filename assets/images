@@ -1,0 +1,113 @@
+/* ========== assets/images/images.css ========== */
+/* Image placeholders and background patterns for Sahaay Setu */
+
+/* Hero Background Pattern */
+.bg-pattern-sahaay {
+  background-image: url('pattern-dots.svg');
+  background-repeat: repeat;
+  background-size: 30px;
+  opacity: 0.05;
+}
+
+/* Worker illustration classes */
+.img-worker-illustration {
+  background-image: url('worker-illustration.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 300px;
+}
+
+.img-scheme-icon {
+  width: 64px;
+  height: 64px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* Scheme-specific images */
+.img-pm-vishwakarma {
+  background-image: url('schemes/pm-vishwakarma.png');
+}
+
+.img-ayushman-bharat {
+  background-image: url('schemes/ayushman-bharat.png');
+}
+
+.img-svanidhi {
+  background-image: url('schemes/svanidhi.png');
+}
+
+/* Team/Avatar images */
+.avatar-placeholder {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2c7da0, #61a5c2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.avatar-lg {
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+}
+
+/* Logo Variations */
+.logo-sahaay {
+  background-image: url('logo/logo-sahaay-setu.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 180px;
+  height: 50px;
+  display: inline-block;
+}
+
+.logo-icon-only {
+  background-image: url('logo/logo-icon.svg');
+  width: 40px;
+  height: 40px;
+  background-size: contain;
+}
+
+/* Loading Spinner Image (CSS-based) */
+.spinner-sahaay {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e0e0e0;
+  border-top: 3px solid #2c7da0;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Images */
+.img-responsive {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Card Image Overlay */
+.card-img-overlay {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.card-img-overlay img {
+  transition: transform 0.3s ease;
+}
+
+.card-img-overlay:hover img {
+  transform: scale(1.05);
+}

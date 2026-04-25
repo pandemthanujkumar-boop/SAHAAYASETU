@@ -1,0 +1,12 @@
+/* ========== CSS/responsive.css ========== */
+@media (max-width: 1024px) {
+  .hero-grid { flex-direction: column-reverse; text-align: center; }
+  .hero-buttons { justify-content: center; }
+  .stats-row { justify-content: center; }
+}
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+  .feature-grid, .scheme-cards { grid-template-columns: 1fr; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 15px; }
+  .btn { padding: 8px 18px; }
+}

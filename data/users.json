@@ -1,0 +1,5 @@
+// ========== data/users.json ==========
+[
+  { "id": 1, "name": "Amit Sharma", "email": "amit@example.com", "phone": "9876543210", "role": "worker" },
+  { "id": 2, "name": "Priya Verma", "email": "priya@example.com", "phone": "9988776655", "role": "employer" }
+]

@@ -1,0 +1,36 @@
+/* ========== css/dashboard.css ========== */
+.sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar a {
+    transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: #e3f2fd;
+    color: #2c7da0;
+    transform: translateX(4px);
+}
+
+.sidebar a.active {
+    background-color: #e3f2fd;
+    color: #2c7da0;
+    font-weight: 600;
+}
+
+.stat-card {
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: static;
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,5 @@
+[
+  { "id": "PM1", "name": "Pradhan Mantri Awas Yojana (Urban)", "department": "Housing & Urban Affairs", "description": "Providing pucca houses to economically weaker sections." },
+  { "id": "AYU1", "name": "Ayushman Bharat - PM Jan Arogya Yojana", "department": "Ministry of Health", "description": "Free treatment up to ₹5 lakh, benefitting over 10 crore families." },
+  { "id": "MGNREGA", "name": "MGNREGA", "department": "Rural Development", "description": "100 days of employment in rural areas." }
+]

@@ -1,0 +1,6 @@
+// ========== data/locations.json ==========
+[
+  { "type": "Skill Center", "name": "ITI Delhi", "lat": 28.6139, "lng": 77.2090, "distance": "1.2km" },
+  { "type": "Ration Shop", "name": "Fair Price Shop - Sector 12", "lat": 28.6245, "lng": 77.2155, "distance": "400m" },
+  { "type": "Job Mela", "name": "Rozgar Mela - 25th April", "lat": 28.6300, "lng": 77.2200, "venue": "Community Hall" }
+]
